@@ -1,0 +1,16 @@
+.venv/
+*.pyc
+__pycache__/
+.env
+node_modules/
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+dist/
+.claude/
+.mulch/
+.overstory/
+.DS_Store
+logs/
+

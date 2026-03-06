@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  geminipool:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - GEMINI_API_KEYS=${GEMINI_API_KEYS}
+    volumes:
+      - balapi_data:/app/data
+    restart: always
+
+volumes:
+  balapi_data:
